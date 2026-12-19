@@ -127,6 +127,11 @@ The following services are available on the Yggdrasil Network, courtesy of our c
   - `ygg.strcat.su` port `6667`
   - `200:a754:c7aa:3f12:5ab:d078:d8d4:b59c` port `6667`
 
+### BashFail
+
+- [BashFail](https://bash.fail/) is available at `ygg.bash.fail` on port `6697` (TLS required).
+- The Yggdrasil IPv6 address is `200:9148:3d2e:8bcf:554a:8d19:5d14:57cf`. Use `ygg.bash.fail` for TLS certificate verification.
+
 ----
 
 ## DNS

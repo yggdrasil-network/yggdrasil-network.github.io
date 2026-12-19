@@ -251,6 +251,9 @@ The Elder Scrolls 3: Morrowind online
   - `ygg.xmr.gd:18089`
   - `201:2d47:2607:ecaf:2909:2dc5:926d:a8df:18089`
 
+- [Monero Love](https://monero.love/) offers a public Monero mainnet node with restricted wallet RPC over Yggdrasil.
+  - `http://[201:1d52:8704:6988:b945:efea:f7a7:cdbb]:18089`
+
 ----
 
 ## Reticulum nodes

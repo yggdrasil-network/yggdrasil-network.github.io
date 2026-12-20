@@ -223,13 +223,6 @@ Note: do not use square brackets in host!
 
 ----
 
-### Hytale
-
-- Bivrost — US-East (Residential FTTH) — No mods — Cross-overlay — Best-effort support — Simple rule(s): Minimal griefing.
-  - `202:79eb:f1b7:799a:f8be:8683:1abd:5338`
-
-----
-
 ### Xonotic
 
 - Bivrost — US-East (Ashburn VA) — Clearnet and Cross-overlay — Best-effort support

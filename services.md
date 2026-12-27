@@ -273,7 +273,7 @@ The Elder Scrolls 3: Morrowind online
 
 ## nostr
 
-- `ws://[316:a486:ec13:8e37:be24:11ff:fe8b:2481]/` - Yggdrasil only relay, requires [invite](https://pyr.twinkle.lol/) from [Pyramid](https://spatianostra.com/the-pyramid-community-relay/) members
+- `ws://[316:a486:ec13:8e37:be24:11ff:fe8b:2481]/` - Yggdrasil relay, requires [invite](https://pyr.twinkle.lol/) from [Pyramid](https://spatianostra.com/the-pyramid-community-relay/) members
 
 ----
 

@@ -155,7 +155,15 @@ The following services are available on the Yggdrasil Network, courtesy of our c
 - `202:1d4e:724e:de52:8273:e2b5:4988:a9ba` port `53`, non-filtering, hosted by [strcat.su](https://strcat.su)
 - `[300:7c75:d590:c5d8::100]`, port `53`, hosted by [evasil](https://magicum.net/), Melbourne, Australia. Alfis and clearnet, no filters.
 - `[301:3423:a49b:f4e0::100]`, port `53`, hosted by [evasil](https://magicum.net/), Sydney, Australia. Alfis and clearnet, no filters.
+- `[201:b8f9:4dd1:8f09:1918:b663:d7cb:77d6]` port `53`, hosted by [Enki], Italy [YggDNS](https://github.com/giorgioladu/YggDNS) (experimental): short `.ygg` names, e.g. `arcadia.ygg`
   
+----
+
+### YggDNS
+
+[YggDNS](https://github.com/giorgioladu/YggDNS) is an experimental DNS proxy for Yggdrasil, written in Go. 
+It resolves short `.ygg` names published by each node, protected by proof of work, and is designed to share them between peers without a central registry.  
+
 ----
 
 ## Code Forges
